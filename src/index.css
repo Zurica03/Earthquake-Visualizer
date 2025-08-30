@@ -1,0 +1,31 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:#0d1117;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+
+/* App container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #0d1117; /* dark background for map + sidebar contrast */
+  color: #e6edf3; /* light text */
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  padding: 16px;
+  gap: 16px; /* creates spacing between map and sidebar */
+}
+
+
+
+
+
+

@@ -1,0 +1,56 @@
+/* EarthquakeMap.css */
+
+.map-container {
+  height: 100vh;
+  width: 100%;
+}
+
+/* Legend Styling */
+.legend {
+  padding: 10px 12px;
+  font: 14px Arial, sans-serif;
+  background: #ffffff; /* dark background */
+  color: #000000; /* light text */
+  border-radius: 8px;
+  line-height: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.legend h4 {
+  margin: 0 0 6px;
+  color: #facc15; /* golden accent for title */
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.legend i {
+  width: 16px;
+  height: 16px;
+  float: left;
+  margin-right: 8px;
+  opacity: 0.9;
+  border-radius: 3px;
+}
+
+
+/* Popup styling */
+.popup-content {
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 220px;
+}
+
+.popup-magnitude {
+  color: #fff;                  /* white text always */
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.popup-text {
+  color: #222;                  /* always dark text */
+}
+
