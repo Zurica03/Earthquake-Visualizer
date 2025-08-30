@@ -9,7 +9,7 @@ import {
 } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-import "./EarthquakeMap.css";
+import "./EarthQuakeMap.css";
 
 // ✅ Function to decide color based on magnitude
 function getColor(mag) {
